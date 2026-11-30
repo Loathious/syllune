@@ -14,7 +14,7 @@
   - A **laptop microphone** far away in a big room picks up the room as much as your voice. Move closer, or use a headset.
   - **Too loud**: the input distorts. Turn the input volume down in Windows Settings → System → Sound.
   - **Too quiet** and noisy: turn the input volume up.
-- **Check your languages.** Settings → Languages should list every language you speak, and no others.
+- **Check your languages.** Settings → Speech should list every language you speak, and no others.
 - **Add the word to your dictionary.** Names and rare terms are spelled right once they are in it. See [Dictionary](dictionary.md).
 - **Check the speech model.** Settings → Speech model marks the one suggested for your PC and languages.
 
@@ -26,7 +26,7 @@
 
 ## Smart writing does not happen
 
-- Check that smart writing is on in Settings → Writing and that its model has finished downloading.
+- Check that smart writing is on in Settings → Smart writing and that its model has finished downloading.
 - Exact never edits. Check the level for the app you dictated into.
 - If smart writing cannot run, Syllune writes your words with the Clean level instead. Nothing is lost.
 
@@ -61,6 +61,6 @@ Windows hides new tray icons. Click the `^` next to the clock and drag the Syllu
 Right-click the tray icon → **Quit Syllune**. Then:
 
 - delete `%APPDATA%\Syllune\user_settings.yaml` to put every setting back to its default, or
-- delete the whole `%APPDATA%\Syllune` folder to also clear history, recordings, your dictionary and downloaded models.
+- delete the whole `%APPDATA%\Syllune` folder to also clear history, recordings and your dictionary.
 
-<!-- S8: check the settings file name and where models are stored in the final build. -->
+Downloaded models are kept apart: speech models in `%USERPROFILE%\.cache\huggingface\hub`, the smart writing model in `%LOCALAPPDATA%\Syllune\llm`. Delete those folders to free their space.

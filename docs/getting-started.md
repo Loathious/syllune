@@ -17,7 +17,7 @@ Setup takes a few minutes. Every step has **Use the recommended setting**, and y
 3. **What you will use it for.** Chat, email, AI tools, coding, notes. This sets the writing defaults for those apps. See [Per-app writing](per-app-writing.md).
 4. **Your PC.** A short test, then a suggested speech model for your PC. The model downloads in the background while you go on.
 5. **Microphone.** Pick the microphone that actually hears you and watch the level meter. Speak for a few seconds and Syllune checks the sound. If something will cost accuracy, such as a Bluetooth headset in call mode or a very quiet input, it tells you what to change.
-6. **Hotkey.** Press it once to try it. If another app already uses it, you are told.
+6. **Your keys.** The keys to dictate, stop and cancel, shown once so you know them.
 7. **Smart writing.** Turn on the built-in AI now, which downloads its model, or choose Later.
 8. **Try it.** Dictate into a practice box and see what Syllune changed.
 
@@ -38,10 +38,10 @@ The pill is Syllune's small window. It rests as a thin line at the edge of your 
 - While you talk, a line moves with your voice.
 - When the text is in, it shows what was changed, with Undo and a way to redo at another level.
 - If there was nowhere to type, it asks **Paste dictation?** the next time you click into a text field.
+- Hover it at rest for three buttons: hands-free dictation, start a meeting, and open the hub.
 - Drag it to dock it at the bottom or either side of the screen.
-- The menu button opens the hub: History, Dictionary, Writing and Settings.
 
-<!-- S8: check the hub's page names and the pill's buttons against the S7 build. -->
+The hub has four places: **Home**; **Writing** (levels and tones, your dictionary, Use as prompt); **History** (dictations, notes and meetings); and **Settings** (general, speech, smart writing, microphone, about).
 
 ## Updates
 

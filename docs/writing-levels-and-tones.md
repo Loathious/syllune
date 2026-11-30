@@ -14,7 +14,7 @@ Every level keeps your names, numbers, dates, links and code exactly. If an edit
 
 Polished uses the built-in AI. If smart writing is off, Polished works like Clean.
 
-<!-- S8: check the level behaviour and limits against S3's final edit levels. -->
+The limits are checked after every edit: Clean may change at most about one word in seven, Polished about a third. An edit over its limit is not used; you get the less edited version, and the pill says so.
 
 ## Tones
 
@@ -28,7 +28,7 @@ The tone decides how the text sounds. It only applies at Clean and Polished.
 
 ## Choosing a level and tone
 
-- Set the default in Settings → Writing.
+- Set the default in Writing → Levels and tones.
 - Each kind of app can have its own level and tone, for example Professional in email and Exact in a terminal. See [Per-app writing](per-app-writing.md).
 
 ## See what changed
@@ -40,7 +40,7 @@ After a dictation the pill shows what was edited. From there you can:
 
 ## Smart writing (the built-in AI)
 
-Polished and some of Clean's harder cases use a small AI model that runs on your PC. It downloads when you turn on smart writing, in setup or later in Settings → Writing. Nothing is sent anywhere, and there is nothing else to install.
+Polished and some of Clean's harder cases use a small AI model that runs on your PC. It downloads when you turn on smart writing, in setup or later in Settings → Smart writing. Nothing is sent anywhere, and there is nothing else to install.
 
 Smart writing also fixes words the speech model was unsure of, using the sentence around them, and leaves words it was sure of alone.
 

@@ -8,7 +8,7 @@ Everything Syllune keeps is in `%APPDATA%\Syllune`. The app window's browser cac
 
 | What | Kept |
 |---|---|
-| Dictation history | Until you delete it, or as long as Settings → History says |
+| Dictation history | Until you delete it, or as long as Settings → General → Keep history says |
 | Recordings | With each dictation, if Keep audio is on; meeting recordings until you delete them |
 | Dictionary and suggested words | Until you remove them |
 | Settings | Until you change them |
@@ -17,17 +17,15 @@ Everything Syllune keeps is in `%APPDATA%\Syllune`. The app window's browser cac
 
 Uninstalling Syllune does not delete this folder, so a reinstall keeps your data. Delete the folder yourself to remove it.
 
-## What Syllune reads on your screen
+## What Syllune reads from the app you are in
 
 To write well, Syllune reads a little from the window you are dictating into, through Windows accessibility:
 
-- the text around the cursor, so a dictation fits into a sentence or a list,
-- names visible in the window, so they are spelled right,
-- the text it just typed, so Undo and redo at another level can replace it.
+- which app you are dictating into, to use its writing defaults (History shows the app's name and icon),
+- whether the place you clicked is a text field, before it offers **Paste dictation?**,
+- the text it just typed, so Undo, redo at another level and Use as prompt can replace it.
 
-This is used only for the dictation at hand. It is never saved or sent anywhere.
-
-<!-- S8: check this list against what S3 and S7 actually read. -->
+This is used only for the dictation at hand. Apart from the app's name in History, it is never saved, and nothing is sent anywhere.
 
 ## Every connection Syllune makes
 
@@ -45,7 +43,7 @@ With your speech model downloaded and update checks off, Syllune makes no connec
 
 ## Bug reports
 
-Settings → **Save logs for a bug report** saves a zip file to your Desktop. Your user name, email addresses and dictionary words are taken out. Nothing is sent: look the file over, then attach it to a [bug report](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml) if you want to.
+Settings → About → **Save logs** saves a zip file to your Desktop. Your user name, email addresses and dictionary words are taken out. Nothing is sent: look the file over, then attach it to a [bug report](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml) if you want to.
 
 ## Questions
 

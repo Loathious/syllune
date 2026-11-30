@@ -24,22 +24,18 @@ Syllune is free. Use everything in it, with no account and no limits.
 - **Writing that fits.** Three edit levels, Exact, Clean and Polished, and three tones, Your own, Casual and Professional. Each level has firm limits on what it may change. See [Writing levels and tones](docs/writing-levels-and-tones.md).
 - **Right for each app.** Chat, email, documents, AI tools, code and terminals each get sensible defaults, and you can change any of them. See [Per-app writing](docs/per-app-writing.md).
 - **See what changed.** The pill shows what was edited. Undo it, or redo the dictation at another level.
-- **Fits into what you are writing.** Dictate into the middle of a sentence or continue a list, and it lines up with the text around it.
-- **Names spelled right.** Names on your screen and words in your dictionary are spelled your way. Syllune suggests words you say often, and you approve each one. See [Dictionary and suggested words](docs/dictionary.md).
+- **Names spelled right.** Words in your dictionary are spelled your way, and names, numbers and links are kept exactly at every level. Syllune suggests words you say often, and you approve each one. See [Dictionary and suggested words](docs/dictionary.md).
 - **AI built in.** The smart writing model runs on your PC too. It downloads when you turn it on. Nothing else to install.
 - **Picked for your PC.** Setup tests your computer and suggests a speech model that is accurate and fast on it. You can change it any time.
 - **Microphone check.** If your microphone is likely costing you accuracy, the pill says so now and then, with one tip to fix it.
 - **Never lost.** Every dictation is saved in History. If there was nowhere to type, the pill offers to paste it the next time you click into a text field. See [History and recordings](docs/history-and-recordings.md).
 - **Meeting notes.** Record a meeting and get a transcript and notes, made on your PC. See [Meeting notes](docs/meeting-notes.md).
-<!-- S8: drop the Meeting notes line (and docs/meeting-notes.md) if open question 4 keeps them out of 1.0. -->
 
 ## Languages
 
 Syllune lists a language only when its speech models meet one quality bar for it, so every language in the list works well:
 
-Arabic, Bulgarian, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Filipino, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese.
-
-<!-- S8: confirm against the final model list (S2) before publishing. Provisional list from the S1 test run of 2026-11-29. -->
+Arabic, Bulgarian, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Indonesian, Italian, Japanese, Malay, Norwegian, Polish, Portuguese, Russian, Slovak, Spanish, Swedish, Tagalog (Filipino), Turkish, Ukrainian and Vietnamese.
 
 More languages join the list as models get better. Something not working well in your language? [Tell us](https://github.com/syllune-app/syllune/issues/new?template=language_quality.yml).
 
@@ -47,10 +43,8 @@ More languages join the list as models get better. Something not working well in
 
 - Windows 10 or 11, 64-bit.
 - A microphone. A headset or a desk microphone gives the best results.
-- Disk space for the app and one speech model. The model is chosen during setup.
-- A graphics card makes dictation faster, but is not required.
-
-<!-- S8: final requirements: RAM, which graphics cards are used (S2: DirectML or Vulkan), what a PC without a graphics card can expect, and the installer size. -->
+- Disk space for the app and the speech model chosen during setup.
+- A graphics card is not required. A card from any maker with enough memory of its own runs speech faster; without one, speech runs on the processor. For most European languages setup then suggests a model made for processors, which stays quick; in other languages long dictations take a few seconds more.
 
 ## Privacy
 
@@ -92,7 +86,7 @@ With update checks on, Syllune looks once a day and tells you when a new version
 
 ## Feedback
 
-- Found a bug? [Report it](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml), with a log file from Settings → **Save logs for a bug report**.
+- Found a bug? [Report it](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml), with a log file from Settings → About → **Save logs**.
 - Have an idea? [Share it](https://github.com/syllune-app/syllune/discussions/categories/ideas).
 - A question? Ask in [Q&A](https://github.com/syllune-app/syllune/discussions/categories/q-a).
 - A security problem? See [SECURITY.md](SECURITY.md).

@@ -23,7 +23,7 @@ Password fields are never typed into.
 
 ## How long things are kept
 
-Settings → History decides:
+Settings → General → **Keep history** decides:
 
 - **Keep dictations:** forever (until you delete them), for a number of days, or not at all.
 - **Keep audio:** whether the recording is saved with each dictation so you can play it back.

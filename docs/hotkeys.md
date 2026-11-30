@@ -7,18 +7,18 @@
 | Stop and press Enter | **Alt** | While recording, stops and sends Enter after the text: handy in chats and AI tools |
 | Cancel | **Esc** | While recording. The recording is kept in History, so nothing is lost |
 | Paste the last dictation again | **Alt+Shift+Z** | When the text landed in the wrong window |
-
-<!-- S8: check the list against the S7 build (voice notes, voice commands and a prompt key are not decided for 1.0). -->
+| Voice note | **Ctrl+Shift+Alt** | Hold and speak. The note goes to History → Notes instead of being typed |
+| Voice command | **Alt+Win** | Hold and say one of the commands in `commands.yaml` |
 
 ## Changing a hotkey
 
-Settings → Hotkeys. Click a hotkey and press the new combination. If another app already uses it, Syllune tells you.
+This version has no hotkey page in Settings. To change one, quit Syllune from the tray icon, open `%APPDATA%\Syllune\user_settings.yaml` in a text editor, and set it under `hotkey:`, for example `recording_hotkey: ctrl+alt`. Start Syllune again.
 
 Good choices hold at least one modifier (Ctrl, Alt, Shift, Win) so you do not trigger them while typing.
 
 ## Hold or toggle
 
-By default you hold the key while you talk. If you prefer to press once to start and once to stop, choose **Toggle** in Settings → Hotkeys.
+By default you hold the key while you talk. To press Ctrl+Win to start and Ctrl to stop instead, set `recording_mode: toggle` under `hotkey:` in the same file.
 
 ## If a hotkey does nothing
 

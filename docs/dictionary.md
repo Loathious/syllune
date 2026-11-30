@@ -18,12 +18,6 @@ Syllune notices names and terms you say often and suggests them for your diction
 
 Suggestions come from your own dictation history on your PC. Nothing is sent anywhere.
 
-## Names on your screen
-
-When you dictate, Syllune also looks at names in the window you are dictating into, for example the people in a chat or the names in an email thread, and spells them the way they appear there. Nothing is saved or sent: it is used for that one dictation.
-
-<!-- S8: check how S3 reads on-screen names and say exactly what is read. -->
-
 ## Removing words
 
 Open the hub → Dictionary and remove the word. Dictation goes back to the speech model's own spelling.

@@ -1,14 +1,12 @@
 # Meeting notes
 
-<!-- S8: keep this page only if open question 4 keeps meeting notes in 1.0; check it against the S7 build. -->
-
 Syllune can record a meeting on your PC and turn it into a transcript and notes. Like everything else in Syllune, it runs on your computer: nothing is uploaded.
 
 ## Recording a meeting
 
-1. Open the hub → Meetings.
-2. Click **Record**. Syllune records your microphone and the sound of the call (what you hear from your speakers or headset).
-3. Click **Stop** when the meeting ends.
+1. Hover the pill and choose **Start meeting**, or open the hub → History → Meetings and click **Record a meeting**.
+2. Recording starts. Syllune records your microphone and the sound of the call (what you hear from your speakers or headset).
+3. Click **Stop recording** when the meeting ends.
 
 Syllune then writes the transcript, split by speaker, and short notes: what was discussed, what was decided and who does what next. A long meeting can take a few minutes on a PC without a graphics card.
 

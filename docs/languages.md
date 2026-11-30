@@ -4,9 +4,7 @@
 
 Syllune lists a language only when one of its speech models meets the same quality bar for it: few wrong words, names spelled right, and text within about a second and a half of when you stop talking on a PC it is suggested for. So every language you can pick works well.
 
-Arabic, Bulgarian, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Filipino, Finnish, French, German, Greek, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese.
-
-<!-- S8: confirm against the final model list (S2). Provisional list from the S1 test run of 2026-11-29. -->
+Arabic, Bulgarian, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Indonesian, Italian, Japanese, Malay, Norwegian, Polish, Portuguese, Russian, Slovak, Spanish, Swedish, Tagalog (Filipino), Turkish, Ukrainian and Vietnamese.
 
 Swedish uses a model trained on Swedish speech, so Swedish dictation is about as accurate as English.
 
@@ -14,7 +12,7 @@ New languages join when a model meets the bar for them. If a listed language doe
 
 ## Choosing your languages
 
-Setup asks which languages you speak. Change them later in Settings → Languages.
+Setup asks which languages you speak. Change them later in Settings → Speech.
 
 Syllune detects the language of each dictation, but only among the languages you chose. It never jumps to a language you do not speak because a word sounded like it.
 
@@ -24,7 +22,7 @@ If you pick one language, detection is skipped and every dictation is in that la
 
 Most people speak one language per dictation, and that is the default.
 
-If you often switch in the middle, for example a Swedish sentence and then an English one, turn on **I switch languages while I talk** in setup or in Settings → Languages. Syllune then splits the recording at your pauses and picks the language for each part, so nothing you said is dropped.
+If you often switch in the middle, for example a Swedish sentence and then an English one, turn on **I switch languages while I talk** in setup or in Settings → Speech. Syllune then splits the recording at your pauses and picks the language for each part, so nothing you said is dropped.
 
 - It needs at least two chosen languages.
 - It is a little slower than normal dictation.
