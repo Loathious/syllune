@@ -1,0 +1,24 @@
+name: Feature idea
+description: Something Syllune could do better or do next.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are also welcome in [Discussions → Ideas](https://github.com/syllune-app/syllune/discussions/categories/ideas), where others can vote and add to them.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The situation and what gets in your way today.
+      placeholder: When I dictate into Excel, I want each sentence in its own cell...
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Syllune help?
+    validations:
+      required: false

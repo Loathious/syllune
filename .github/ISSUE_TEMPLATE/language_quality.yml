@@ -1,0 +1,87 @@
+name: Language quality report
+description: Dictation in a listed language is less accurate than it should be.
+labels: ["language"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Syllune only lists languages that meet its quality bar, so a language that works badly is a bug we want to hear about.
+        Examples of what went wrong help most: what you said, and what Syllune wrote.
+
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Polish
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: What you said, and what Syllune wrote
+      description: A few examples. Write what you said in the first line and what came out in the second.
+      placeholder: |
+        Said:    Spotkanie przesuwamy na czwartek o dziesiątej.
+        Written: Spotkanie przesuwamy na czwartek od dziesiątej.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of mistakes?
+      multiple: true
+      options:
+        - Wrong words
+        - Names or brands spelled wrong
+        - Words left out
+        - Written in the wrong language
+        - Punctuation or capital letters
+        - Too slow
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Speech model
+      description: Settings → Speech model.
+    validations:
+      required: false
+
+  - type: input
+    id: other-languages
+    attributes:
+      label: Your other chosen languages
+      description: Settings → Languages. Say if "I switch languages while I talk" is on.
+      placeholder: English, Polish; switching off
+    validations:
+      required: false
+
+  - type: input
+    id: microphone
+    attributes:
+      label: Microphone
+      description: And what Settings → Microphone says about it, if anything.
+      placeholder: USB headset, check says OK
+    validations:
+      required: false
+
+  - type: input
+    id: accent
+    attributes:
+      label: Accent or dialect (optional)
+      placeholder: Silesian; native speaker
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Syllune version
+      description: Settings → About.
+      placeholder: "1.0.0"
+    validations:
+      required: true

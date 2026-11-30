@@ -1,0 +1,72 @@
+name: Bug report
+description: Something in Syllune does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A log file makes most bugs much faster to fix:
+        open Syllune, go to Settings and click **Save logs for a bug report** at the bottom.
+        It saves a zip file to your Desktop, with your user name, email addresses and dictionary words taken out.
+        Look it over, then drag it into the Logs box below.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: I held Ctrl+Win in Outlook and spoke, but nothing was typed. The pill showed...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open ...
+        2. Hold Ctrl+Win and say ...
+        3. ...
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Syllune version
+      description: Settings → About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: false
+
+  - type: input
+    id: app
+    attributes:
+      label: The app you dictated into
+      placeholder: Outlook, Discord, Chrome, Windows Terminal...
+    validations:
+      required: false
+
+  - type: input
+    id: microphone
+    attributes:
+      label: Microphone
+      placeholder: Laptop microphone, USB headset, Bluetooth earbuds...
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Drag the zip file from **Save logs for a bug report** here.
+    validations:
+      required: false
