@@ -8,7 +8,7 @@ Arabic, Bulgarian, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Fi
 
 Swedish uses a model trained on Swedish speech, so Swedish dictation is about as accurate as English.
 
-New languages join when a model meets the bar for them. If a listed language does not work well for you, please [send a language quality report](https://github.com/syllune-app/syllune/issues/new?template=language_quality.yml).
+New languages join when a model meets the bar for them. If a listed language does not work well for you, please [send a language quality report](https://github.com/Loathious/syllune/issues/new?template=language_quality.yml).
 
 ## Choosing your languages
 

@@ -2,15 +2,15 @@
 
 <h3 align="center">Talk instead of typing. Everything stays on your PC.</h3>
 
+<p align="center"><b>Public beta</b>: version 1.0, tested on a few PCs so far. Bug reports are very welcome.</p>
+
 <p align="center">
-  <a href="https://syllune.app/download"><b>Download for Windows</b></a> ·
-  <a href="https://syllune.app">Website</a> ·
+  <a href="https://github.com/Loathious/syllune/releases"><b>Download for Windows</b></a> ·
   <a href="docs/getting-started.md">Getting started</a> ·
-  <a href="https://github.com/syllune-app/syllune/releases">Releases</a> ·
-  <a href="https://github.com/syllune-app/syllune/discussions">Discussions</a>
+  <a href="https://github.com/Loathious/syllune/releases">Releases</a> ·
+  <a href="https://github.com/Loathious/syllune/discussions">Discussions</a>
 </p>
 
-<!-- S8: replace with the demo GIF (docs/assets/demo.gif, under 5 MB, about 10 s: hold the key, speak into a chat box, the text lands, "what changed" on the pill). -->
 <p align="center"><img src="docs/assets/pill.png" alt="The Syllune pill: a thin line at rest, three buttons on hover, a moving line while you talk, Copied when done, and a Paste dictation? question when there was nowhere to type" width="880"></p>
 
 Hold a shortcut, speak, let go. Syllune writes what you said wherever your cursor is: a chat box, an email, a document, an AI tool, a terminal. Speech recognition runs on your own computer, so your voice is never uploaded, there is no account, and once setup is done it works offline.
@@ -37,7 +37,7 @@ Syllune lists a language only when its speech models meet one quality bar for it
 
 Arabic, Bulgarian, Catalan, Chinese, Croatian, Czech, Danish, Dutch, English, Finnish, French, German, Greek, Indonesian, Italian, Japanese, Malay, Norwegian, Polish, Portuguese, Russian, Slovak, Spanish, Swedish, Tagalog (Filipino), Turkish, Ukrainian and Vietnamese.
 
-More languages join the list as models get better. Something not working well in your language? [Tell us](https://github.com/syllune-app/syllune/issues/new?template=language_quality.yml).
+More languages join the list as models get better. Something not working well in your language? [Tell us](https://github.com/Loathious/syllune/issues/new?template=language_quality.yml).
 
 ## Requirements
 
@@ -65,8 +65,7 @@ No. Speech recognition and smart writing both run on your PC.
 Almost any app with a text field. Apps that run as administrator are the main exception: Windows does not let a normal program type into them. Your text then waits in History.
 
 **Is it signed?**
-<!-- S8: answer once signing is decided (plan section 9). -->
-Windows may show a SmartScreen warning the first time you run the installer. [Troubleshooting](docs/troubleshooting.md#windows-warns-about-the-installer) explains it and how to check the download.
+Not yet. Windows shows a SmartScreen warning the first time you run the installer: choose **More info**, then **Run anyway**. [Troubleshooting](docs/troubleshooting.md#windows-warns-about-the-installer) explains it and how to check the download.
 
 **How do updates work?**
 With update checks on, Syllune looks once a day and tells you when a new version is out. It never installs anything by itself. Download it and run it over the old one; your settings, dictionary and history stay.
@@ -86,9 +85,9 @@ With update checks on, Syllune looks once a day and tells you when a new version
 
 ## Feedback
 
-- Found a bug? [Report it](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml), with a log file from Settings → About → **Save logs**.
-- Have an idea? [Share it](https://github.com/syllune-app/syllune/discussions/categories/ideas).
-- A question? Ask in [Q&A](https://github.com/syllune-app/syllune/discussions/categories/q-a).
+- Found a bug? [Report it](https://github.com/Loathious/syllune/issues/new?template=bug_report.yml), with a log file from Settings → About → **Save logs**.
+- Have an idea? [Share it](https://github.com/Loathious/syllune/discussions/categories/ideas).
+- A question? Ask in [Q&A](https://github.com/Loathious/syllune/discussions/categories/q-a).
 - A security problem? See [SECURITY.md](SECURITY.md).
 
 This repository holds Syllune's documentation, releases and feedback. The app's source code is not published here.

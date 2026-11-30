@@ -32,9 +32,7 @@
 
 ## Windows warns about the installer
 
-<!-- S8: rewrite once signing is decided (plan section 9). -->
-
-Windows SmartScreen may show "Windows protected your PC" the first time. Choose **More info**, then **Run anyway**.
+The installer is not signed yet, so Windows SmartScreen shows "Windows protected your PC" the first time. Choose **More info**, then **Run anyway**.
 
 Before that you can check that the download is intact. Each release lists the installer's SHA-256 checksum. In PowerShell, in the folder you downloaded to:
 
@@ -42,7 +40,7 @@ Before that you can check that the download is intact. Each release lists the in
 Get-FileHash .\Syllune-Setup-1.0.0-x64.exe
 ```
 
-The hash should match the one on the [release page](https://github.com/syllune-app/syllune/releases).
+The hash should match the one on the [release page](https://github.com/Loathious/syllune/releases).
 
 An antivirus may be wary of an app that listens for a hotkey and types text. Syllune only watches its own hotkeys and only types what you dictated. If your antivirus quarantines it, restore it and report it to the antivirus maker as a false positive.
 
@@ -54,7 +52,7 @@ Windows hides new tray icons. Click the `^` next to the clock and drag the Syllu
 
 1. Open Settings and click **Save logs for a bug report** at the bottom. A zip file is saved to your Desktop, with your user name, email addresses and dictionary words taken out.
 2. Look it over.
-3. Attach it to a [bug report](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml).
+3. Attach it to a [bug report](https://github.com/Loathious/syllune/issues/new?template=bug_report.yml).
 
 ## Starting over
 

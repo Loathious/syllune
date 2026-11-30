@@ -2,7 +2,7 @@
 
 ## Install
 
-1. Download the installer from [syllune.app/download](https://syllune.app/download) or from [Releases](https://github.com/syllune-app/syllune/releases).
+1. Download the installer from [Releases](https://github.com/Loathious/syllune/releases).
 2. Run it. It installs for your Windows user only and needs no administrator rights.
 3. Open Syllune from the Start menu.
 

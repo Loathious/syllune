@@ -1,8 +1,10 @@
 # Changelog
 
-Every Syllune release, newest first. Downloads are on [syllune.app/download](https://syllune.app/download) and [Releases](https://github.com/syllune-app/syllune/releases).
+Every Syllune release, newest first. Downloads are on [Releases](https://github.com/Loathious/syllune/releases).
 
-## 1.0.0 (2026-12-01)
+## 1.0.0 Beta (2026-11-30)
+
+The first public version, released as a beta: everything works, but it has only been tested on a few PCs. Please report anything odd.
 
 The first public release.
 

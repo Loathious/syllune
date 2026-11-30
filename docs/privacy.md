@@ -35,16 +35,16 @@ This is used only for the dictation at hand. Apart from the app's name in Histor
 | When you turn on smart writing | `huggingface.co` and its download servers | A normal download request for the AI model files |
 | Once a day, if update checks are on | `syllune.app/version.json` | A normal web request; the reply says which version is newest |
 
-<!-- S8: capture the real traffic of the final build once and confirm this table (model hosts, the AI model host, whether update checks are on by default). -->
+That is all from Syllune. Its graphics runtime, Microsoft DirectML, is covered by Microsoft's license, which says it may send diagnostic data to Microsoft as your Windows diagnostic data settings allow; you control that in Windows Settings → Privacy & security → Diagnostics & feedback.
 
-That is all. Like any web request, these reveal your IP address to the server. They contain no audio, no text, no settings and no identifier for you or your PC.
+Like any web request, Syllune's connections reveal your IP address to the server. They contain no audio, no text, no settings and no identifier for you or your PC.
 
 With your speech model downloaded and update checks off, Syllune makes no connections at all.
 
 ## Bug reports
 
-Settings → About → **Save logs** saves a zip file to your Desktop. Your user name, email addresses and dictionary words are taken out. Nothing is sent: look the file over, then attach it to a [bug report](https://github.com/syllune-app/syllune/issues/new?template=bug_report.yml) if you want to.
+Settings → About → **Save logs** saves a zip file to your Desktop. Your user name, email addresses and dictionary words are taken out. Nothing is sent: look the file over, then attach it to a [bug report](https://github.com/Loathious/syllune/issues/new?template=bug_report.yml) if you want to.
 
 ## Questions
 
-Ask in [Discussions](https://github.com/syllune-app/syllune/discussions/categories/q-a) or write to hello@syllune.app. The full privacy policy is at [syllune.app/privacy](https://syllune.app/privacy).
+Ask in [Discussions](https://github.com/Loathious/syllune/discussions/categories/q-a) or write to hello@syllune.app.
