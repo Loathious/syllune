@@ -17,12 +17,27 @@ Hold a shortcut, speak, let go. Syllune writes what you said wherever your curso
 
 Syllune is free. Use everything in it, with no account and no limits.
 
+## Download
+
+1. Download **Syllune-Setup-1.0.0-x64.exe** (196 MB) from [Releases](https://github.com/Loathious/syllune/releases/tag/v1.0.0-beta).
+2. Run it. It installs for your Windows user only and needs no administrator rights. The installer isn't signed yet, so Windows warns about it the first time: choose **More info**, then **Run anyway**.
+3. Setup asks which languages you speak, tests your PC and microphone, and downloads the speech model that suits your PC. Then click into any text field, hold **Ctrl+Win** and talk.
+
+To check the download first, compare its SHA-256 with the one on the release. In PowerShell, in the folder you downloaded to:
+
+```powershell
+Get-FileHash .\Syllune-Setup-1.0.0-x64.exe
+```
+
+For 1.0 it is `849db70c259154d1f75342cbc92c7871c2d2ad1abd8bee4b11fe2e4add194cc2`. [Getting started](docs/getting-started.md) walks through setup step by step.
+
 ## What it does
 
 - **Dictation anywhere.** Hold Ctrl+Win and talk, or double-tap it to go hands-free. Pause to think; it keeps listening while you hold the keys.
 - **Your languages.** Pick the languages you speak in setup, and Syllune only ever chooses among them. If you switch languages while you talk, turn that on too. See [Languages](docs/languages.md).
 - **Writing that fits.** Three edit levels, Exact, Clean and Polished, and three tones, Your own, Casual and Professional. Each level has firm limits on what it may change. See [Writing levels and tones](docs/writing-levels-and-tones.md).
 - **Right for each app.** Chat, email, documents, AI tools, code and terminals each get sensible defaults, and you can change any of them. See [Per-app writing](docs/per-app-writing.md).
+- **Use as prompt.** In AI tools, the pill offers to turn what you said into a structured prompt.
 - **See what changed.** The pill shows what was edited. Undo it, or redo the dictation at another level.
 - **Names spelled right.** Words in your dictionary are spelled your way, and names, numbers and links are kept exactly at every level. Syllune suggests words you say often, and you approve each one. See [Dictionary and suggested words](docs/dictionary.md).
 - **AI built in.** The smart writing model runs on your PC too. It downloads when you turn it on. Nothing else to install.
@@ -48,7 +63,7 @@ More languages join the list as models get better. Something not working well in
 
 ## Privacy
 
-Your voice, your text and your settings stay on your PC, in `%APPDATA%\Syllune`. Syllune has no account, no telemetry and no tracking. It goes online only to download the speech model and the writing model you chose, and, with update checks on, once a day to see whether a new version is out. Every connection is listed in [Privacy](docs/privacy.md).
+Your voice, your text and your settings stay on your PC, in `%APPDATA%\Syllune`. Syllune has no account, no telemetry and no tracking. It goes online only to download the speech model and the writing model you chose, and to check for a new version once a day (in 1.0, only if you turn update checks on). No connection carries your audio, your text or anything that identifies you. Every connection is listed in [Privacy](docs/privacy.md).
 
 ## Questions
 
@@ -68,7 +83,12 @@ Almost any app with a text field. Apps that run as administrator are the main ex
 Not yet. Windows shows a SmartScreen warning the first time you run the installer: choose **More info**, then **Run anyway**. [Troubleshooting](docs/troubleshooting.md#windows-warns-about-the-installer) explains it and how to check the download.
 
 **How do updates work?**
-With update checks on, Syllune looks once a day and tells you when a new version is out. It never installs anything by itself. Download it and run it over the old one; your settings, dictionary and history stay.
+Version 1.0 looks once a day if you turn update checks on in Settings, and tells you when a new version is out. It never installs anything by itself: download the new version and run it over the old one. Your settings, dictionary and history stay.
+
+From version 1.1, Syllune updates itself. Shortly after it starts and once a day it checks for a new version, downloads it in the background, makes sure it is the file we signed, and installs it while you're not using Syllune. Then it starts again and tells you which version it updated to. You can turn automatic updates off in Settings.
+
+**Can I use it at work?**
+Yes, at home and at work, including commercial work, and an organisation may install it for its people. The [license](LICENSE) has the details.
 
 ## Documentation
 
@@ -82,6 +102,7 @@ With update checks on, Syllune looks once a day and tells you when a new version
 - [Meeting notes](docs/meeting-notes.md)
 - [Privacy](docs/privacy.md)
 - [Troubleshooting](docs/troubleshooting.md)
+- [Changelog](CHANGELOG.md)
 
 ## Feedback
 
@@ -94,4 +115,4 @@ This repository holds Syllune's documentation, releases and feedback. The app's 
 
 ## License
 
-Syllune is free to use. See [LICENSE](LICENSE).
+Syllune is free to use, at home and at work, under the [Syllune License](LICENSE). The documentation in this repository may be shared and quoted with a link back to it.

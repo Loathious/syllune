@@ -33,13 +33,15 @@ This is used only for the dictation at hand. Apart from the app's name in Histor
 |---|---|---|
 | Setup, or when you choose another speech model | `huggingface.co` and its download servers | A normal download request for the model files |
 | When you turn on smart writing | `huggingface.co` and its download servers | A normal download request for the AI model files |
-| Once a day, if update checks are on | `syllune.app/version.json` | A normal web request; the reply says which version is newest |
+| Version 1.0: once a day, if update checks are on | `syllune.app/version.json` | A normal web request; the reply says which version is newest |
+| From version 1.1: shortly after Syllune starts and once a day, unless automatic updates are off | `syllune.app/version.json` | The same request, carrying only the app's version |
+| From version 1.1: when there is a new version | `github.com` and its download servers | A normal download request for the installer, which Syllune checks against the signed version file before installing it |
 
 That is all from Syllune. Its graphics runtime, Microsoft DirectML, is covered by Microsoft's license, which says it may send diagnostic data to Microsoft as your Windows diagnostic data settings allow; you control that in Windows Settings → Privacy & security → Diagnostics & feedback.
 
 Like any web request, Syllune's connections reveal your IP address to the server. They contain no audio, no text, no settings and no identifier for you or your PC.
 
-With your speech model downloaded and update checks off, Syllune makes no connections at all.
+With your speech model downloaded and update checks off (automatic updates, from version 1.1), Syllune makes no connections at all.
 
 ## Bug reports
 

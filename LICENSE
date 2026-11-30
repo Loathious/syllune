@@ -1,30 +1,214 @@
-Syllune
+Syllune License
+
 Copyright (c) 2026 Syllune. All rights reserved.
 
-Syllune is proprietary software, offered free of charge.
+These terms are an agreement between you and the maker of Syllune ("we",
+"us"). They cover every edition of Syllune: the free version that anyone can
+download, and Early Access, a separate build for invited testers. By
+installing or using Syllune you accept these terms. If you don't accept
+them, don't install or use Syllune.
 
-You may download, install and use Syllune on your own devices, for personal
-or work use, free of charge.
+"Syllune" here means the Syllune software, its installer, its updates and
+the documentation that comes with it. "You" means the person who uses it,
+or the organisation that installs it for its people.
 
-Without written permission from the copyright holder you may not:
 
-  - copy, redistribute, sell, rent, lend or sublicense Syllune or any part
-    of it, including the installer;
-  - modify, translate, decompile or adapt Syllune, or publish or distribute
-    works based on it;
-  - remove or alter this notice or any other copyright notice.
+1. What you may do
 
-The documentation in this repository may be shared and quoted with a link
-back to it.
+   We give you a licence, free of charge, to download, install and use
+   Syllune on any number of computers that you own or control, for personal
+   use and for work, including commercial work. An organisation may install
+   it for the people who work for it, and they may use it under these terms.
+   No account and no registration are needed.
 
-Syllune includes open-source components. They keep their own licenses, which
-are listed in the app under Settings > About > Licenses.
+   The licence is non-exclusive and you may not transfer it. Syllune is
+   licensed to you, not sold. We keep every right these terms don't give
+   you, including the Syllune name and logo.
 
-SYLLUNE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
-WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH SYLLUNE OR ITS USE.
 
-A version of Syllune you have received stays under the terms it came with.
+2. What you may not do
+
+   Except as these terms or applicable law expressly allow, you may not:
+
+   a. sell, rent, lease, lend, sublicense or otherwise charge for Syllune or
+      any part of it;
+   b. distribute Syllune or its installer to others, other than by sharing a
+      link to the official download page (https://syllune.app/download) or
+      installing it within your own organisation as described above;
+   c. modify, translate, adapt, decompile, disassemble or reverse engineer
+      Syllune, or create works based on it, except as sections 3 and 4
+      allow;
+   d. get around the way Syllune separates its editions, or the end of Early
+      Access;
+   e. remove or change this notice, the copyright notices in Syllune, or the
+      notices in THIRD_PARTY_NOTICES.md;
+   f. use Syllune to break the law, including recording or transcribing
+      other people where the law requires their consent and you don't have
+      it.
+
+
+3. Rights the law gives you
+
+   Nothing in these terms takes away rights that the law gives you and that
+   an agreement cannot exclude. In particular, under the EU rules on the
+   legal protection of computer programs (Directive 2009/24/EC, and in
+   Sweden the Copyright Act), you may make a back-up copy of Syllune where
+   you need one to use it, observe, study and test how Syllune works while
+   you use it, and decompile it to the extent that is indispensable to make
+   an independently created program work with it, on the conditions the law
+   sets.
+
+
+4. Open-source components
+
+   Syllune includes open-source components, listed with their licenses in
+   THIRD_PARTY_NOTICES.md, which is installed with Syllune and shown in
+   Settings. Each component is licensed to you under its own license, not
+   under these terms, and nothing in these terms limits the rights those
+   licenses give you. In particular, you may replace or modify the
+   components licensed under the GNU Lesser General Public License with your
+   own versions, and reverse engineer Syllune to the extent needed to debug
+   such changes.
+
+   Speech, voice-detection and AI models that Syllune downloads or uses are
+   likewise used under their own licenses, listed in the same file.
+
+
+5. Early Access
+
+   Early Access is a separate build of Syllune for people we invite. These
+   terms apply to it, together with the following:
+
+   a. Early Access contains features that are still being tested. They may
+      not work as described, may change, and may be removed or never reach
+      the free version.
+   b. Early Access runs for a limited time, which we decide. We may end it
+      at any time, for everyone or for someone who breaks these terms. The
+      app checks a small file signed by us on syllune.app at startup and
+      once a day to learn whether Early Access is still running.
+   c. When Early Access ends, the app tells you once and carries on as the
+      free version, under these terms. Your data stays on your computer.
+      What you made with Early Access features is kept, but those features
+      stop working.
+   d. Early Access is for you alone. Don't share its installer, its download
+      links or the address of its page with anyone we haven't invited. You
+      may talk about your experience with it.
+
+
+6. Automatic updates
+
+   Syllune keeps itself up to date. Shortly after it starts and once a day,
+   it asks syllune.app whether there is a newer version of your edition. If
+   there is, it downloads the installer in the background, checks that it
+   is the file we signed, and installs it while you're not using Syllune.
+   Syllune then restarts. Updates never read, send or change your
+   recordings, history, dictionary or settings.
+
+   Automatic updates are on by default. To turn them off, open Settings and
+   switch off automatic updates; Syllune then checks for a new version only
+   when you press Check now. Version 1.0 of Syllune checks only if you turn
+   update checks on, and never installs an update by itself.
+
+   An update may add, change or remove features. Updates are covered by
+   these terms, unless an update comes with new terms as section 14
+   describes.
+
+
+7. AI editing can make mistakes
+
+   Syllune turns speech into text, and can rewrite that text with an AI
+   model, for example with AI editing or Use as prompt. Speech recognition
+   and AI both run on your computer and both can be wrong: they can mishear
+   words, change the meaning, leave things out, add things that weren't
+   said, or produce text that is inaccurate or inappropriate. Check text
+   before you send it or rely on it, especially in legal, medical, financial
+   or safety matters. Don't use Syllune where a mistake in the text could
+   cause death, injury or serious damage.
+
+
+8. Your content and your privacy
+
+   What you dictate, your recordings and the text they become are yours.
+   They stay on your computer, and we don't receive them. How Syllune and
+   its website handle data is described in the privacy policy at
+   https://syllune.app/privacy. You are responsible for how you use Syllune
+   and what you do with the text it writes.
+
+
+9. Feedback
+
+   If you send us ideas, suggestions or bug reports, we may use them freely
+   and without any obligation to you. You never have to send any. Syllune
+   only sends a bug report if you choose to send it yourself.
+
+
+10. Ending
+
+   You may stop using Syllune at any time by uninstalling it. Uninstalling
+   leaves your data folder in place unless you choose to remove it.
+
+   If you break these terms in a way that matters, your right to use
+   Syllune ends, and you must stop using it and uninstall it. Sections 3, 4,
+   7, 9 and 11 to 15 continue to apply.
+
+
+11. No warranty
+
+   To the extent the law allows, Syllune is provided "as is" and "as
+   available", without warranty of any kind, express or implied, including
+   warranties of merchantability, fitness for a particular purpose,
+   accuracy and non-infringement. We don't promise that Syllune will be
+   free of errors, work without interruption, or keep any particular
+   feature. Early Access is provided with even less assurance, as section 5
+   describes.
+
+
+12. Limitation of liability
+
+   To the extent the law allows, we are not liable for any indirect or
+   consequential loss, loss of data, profit, revenue or business, or for
+   any loss caused by text that Syllune wrote, arising from or in
+   connection with Syllune or its use, whether in contract, tort or
+   otherwise.
+
+   Nothing in these terms limits or excludes liability for death or
+   personal injury caused by negligence, for fraud, for loss caused
+   intentionally or through gross negligence, or any other liability that
+   the law does not allow to be limited.
+
+
+13. Consumers
+
+   If you use Syllune as a consumer, the law of the country where you live
+   may give you rights that an agreement cannot take away. These terms
+   don't limit those rights, and where a section above conflicts with them,
+   those rights apply instead.
+
+
+14. The copy you have, and changes
+
+   These terms don't expire. The version of Syllune you have keeps working
+   under the terms it came with for as long as you choose to use it.
+
+   We may change these terms for later versions. The current terms, with
+   their date, are always at https://syllune.app/license. If a change takes
+   away rights you have, we say so on syllune.app before the update that
+   brings it is released, and you can turn off automatic updates and keep
+   the version you have under its terms. A later version you install,
+   yourself or through automatic updates, comes with the terms in force
+   when it was released.
+
+
+15. Law and disputes
+
+   These terms are governed by Swedish law, without its rules on which
+   country's law applies and without the UN Convention on Contracts for the
+   International Sale of Goods. Disputes go to the courts of Sweden. If you
+   are a consumer, you keep the protection of the mandatory law of the
+   country where you live and may bring a claim in its courts. Consumers in
+   Sweden may also turn to the National Board for Consumer Disputes (ARN).
+
+   If a part of these terms is found invalid, the rest stays in force. Not
+   enforcing a part of these terms doesn't mean we give it up. We may
+   transfer this agreement to someone who takes over Syllune; your rights
+   under it stay the same.
